@@ -28,7 +28,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ridma-kithara&label=PROFILE+VIEWS&color=22d3ee&style=for-the-badge" alt="Profile views">
   <img src="https://img.shields.io/github/followers/Ridma-kithara?label=FOLLOWERS&style=for-the-badge&color=a78bfa&logo=github&logoColor=white" alt="Followers">
-  <img src="https://img.shields.io/badge/REPOS-10-22d3ee?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+  <img src="https://img.shields.io/badge/PUBLIC_REPOS-10-22d3ee?style=for-the-badge&logo=github&logoColor=white" alt="10 public repositories (count at last update)">
   <img src="https://img.shields.io/badge/OPEN_TO-COLLABS-34d399?style=for-the-badge" alt="Open to collaborations">
 </p>
 
@@ -52,13 +52,13 @@
 I'm a software engineering student from Sri Lanka who likes the part where an idea becomes a thing you can click, play, or break. My work sits where **code, play and real-world impact** overlap: Unity games, AI/IoT platforms and trilingual web experiences.
 
 - 🎓 **HND in Software Engineering** — ICBT Campus / Cardiff Metropolitan University
-- 🎮 **Founder** — RK VANTAGE GAMES, the studio behind **NEON VELOCITY**
+- 🎮 **Founder** — RK VANTAGE GAMES, the studio behind **NEON VELOCITY** and **LAST SIGNAL**
 - 🛡️ **Social Media & Webmaster Coordinator** — ICBT Campus
 - 🧠 **Currently exploring** — Unity URP, FastAPI, Flutter, local AI and IoT
 - 📍 **Based in** — Athurugiriya, Sri Lanka
 - ⚡ **Builder's motto** — *Build it. Test it. Show the receipts.*
 
-> **Now:** hardening NEON VELOCITY's premium backend · shipping TrustFarm's digital twin · keeping the Cyber Awareness Hub trilingual.
+> **Now:** keeping **NEON VELOCITY** in private development until its source is ready · maintaining TrustFarm's SmartCrop AI platform and the trilingual Cyber Awareness Hub · documenting older coursework projects.
 
 </td>
 </tr>
@@ -99,18 +99,17 @@ I'm a software engineering student from Sri Lanka who likes the part where an id
 <td width="56%" valign="top">
 
 #### 🎮 NEON VELOCITY
-<a href="https://github.com/Ridma-kithara/NEON-VELOCITY"><img src="https://img.shields.io/badge/FLAGSHIP-ACTIVE-22d3ee?style=flat-square&labelColor=0b0e17" alt="Flagship"></a>
-<a href="https://github.com/Ridma-kithara/NEON-VELOCITY"><img src="https://img.shields.io/badge/Unity_6-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity 6"></a>
-<a href="https://github.com/Ridma-kithara/NEON-VELOCITY"><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#"></a>
+<img src="https://img.shields.io/badge/PRIVATE-WIP-a78bfa?style=flat-square&labelColor=0b0e17" alt="Private, work in progress">
+<img src="https://img.shields.io/badge/Unity_6-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity 6">
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#">
 
 A three-lane, **neon-noir endless runner** built in Unity 6 + URP + C#, with an original **server-authoritative Python multiplayer backend**.
 
 - **20** rotating districts, a **7-state** time-of-day system and **6** game modes.
 - Server-owned multiplayer circuit, premium GEM wallet, account recovery and platform IAP verification.
-- **Verified build:** 43/43 EditMode · 18/18 PlayMode · 66/66 core · 79/79 backend · 936/936 static checks.
+- Reported from the Phase 03 build (30 Oct 2026): 43/43 EditMode · 18/18 PlayMode · 66/66 core · 79/79 backend · 936/936 static checks.
 
-<a href="https://github.com/Ridma-kithara/NEON-VELOCITY"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source"></a>
-<a href="https://github.com/Ridma-kithara/NEON-VELOCITY/blob/main/Documentation/PHASE03_FINAL_REPORT.md"><img src="https://img.shields.io/badge/READ_THE_REPORT-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Read the report"></a>
+<sub>🔒 <b>Private work in progress:</b> there is no public NEON VELOCITY repository, demo or report link yet. The numbers above come from the project's own Phase 03 report and are not publicly reproducible from this profile.</sub>
 
 </td>
 <td width="44%" valign="top">
@@ -167,6 +166,31 @@ A free, **trilingual cyber-security education platform** for ICBT Campus student
 </td>
 <td width="44%" valign="top">
   <img src="https://raw.githubusercontent.com/Ridma-kithara/Ridma-kithara/main/assets/cyber-home.webp" width="100%" alt="Cyber Awareness Hub home page">
+</td>
+</tr>
+</table>
+
+<br>
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+#### 📡 LAST SIGNAL
+<a href="https://github.com/Ridma-kithara/LAST-SIGNAL"><img src="https://img.shields.io/badge/D25_MASTER_BUILD-22d3ee?style=flat-square&labelColor=0b0e17" alt="D25 master production build"></a>
+<a href="https://github.com/Ridma-kithara/LAST-SIGNAL"><img src="https://img.shields.io/badge/Unity_6-100000?style=flat-square&logo=unity&logoColor=white" alt="Unity 6"></a>
+<a href="https://github.com/Ridma-kithara/LAST-SIGNAL"><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#"></a>
+<a href="https://github.com/Ridma-kithara/LAST-SIGNAL"><img src="https://img.shields.io/badge/PUBLIC-34d399?style=flat-square&labelColor=0b0e17" alt="Public repository"></a>
+
+A **single-player survival-mystery campaign** set on a drowned island that decides who can be heard — five acts, 30 story missions, a separate quiet-window mission and four endings.
+
+- Built in **Unity 6 (6000.6.7f1) URP + C#**, with the Blender 4.5 LTS sources for the island, structures, props, vegetation, wildlife and 14 characters included alongside the exported assets.
+- Delivered as the **D25 master production build** (9 December 2026); the README and `Documentation/` cover how to open and rebuild the project, the verification harness and the known production gaps.
+- Source, reports and build notes are public in the repo.
+
+<a href="https://github.com/Ridma-kithara/LAST-SIGNAL"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source"></a>
+<a href="https://github.com/Ridma-kithara/LAST-SIGNAL/blob/main/README.md"><img src="https://img.shields.io/badge/READ_THE_README-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Read the README"></a>
+
 </td>
 </tr>
 </table>
@@ -236,7 +260,7 @@ HTML landing page for IEEE Day at ICBT Campus — contact details and event info
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ridma-kithara/Ridma-kithara/main/assets/evidence.svg" alt="NEON VELOCITY build telemetry: 43/43 EditMode, 18/18 PlayMode, 66/66 core, 79/79 backend, 936/936 static checks, 30 km track stream" width="100%">
+  <img src="https://raw.githubusercontent.com/Ridma-kithara/Ridma-kithara/main/assets/evidence.svg" alt="NEON VELOCITY Phase 03 report snapshot from the private repo: 43/43 EditMode, 18/18 PlayMode, 66/66 core, 79/79 backend, 936/936 static checks, 30 km track stream" width="100%">
 </p>
 
 <table>
@@ -256,18 +280,17 @@ HTML landing page for IEEE Day at ICBT Campus — contact details and event info
 
 ### 🔗 Receipts
 
-- [NEON VELOCITY — Phase 03 report](https://github.com/Ridma-kithara/NEON-VELOCITY/blob/main/Documentation/PHASE03_FINAL_REPORT.md)
-- [NEON VELOCITY — test report](https://github.com/Ridma-kithara/NEON-VELOCITY/blob/main/Documentation/TEST_REPORT.md)
-- [NEON VELOCITY — known limitations](https://github.com/Ridma-kithara/NEON-VELOCITY/blob/main/Documentation/KNOWN_LIMITATIONS.md)
+- [LAST SIGNAL — public repo & README](https://github.com/Ridma-kithara/LAST-SIGNAL)
 - [TrustFarm — live demo](https://ridma-kithara.github.io/TrustFarm_INNOVA/) · [3D circuit](https://ridma-kithara.github.io/TrustFarm_INNOVA/circuit.html)
 - [Cyber Awareness Hub — live site](https://ridma-kithara.github.io/Cyber-Awareness-Hub-Exito-/)
 - [LinkedIn — certificates & activity](https://www.linkedin.com/in/ridma-kithara-619243303)
+- NEON VELOCITY — Phase 03 report, test report and known limitations exist in the private repo; no public link until it is published
 
 </td>
 </tr>
 </table>
 
-> **Verification note:** the telemetry above is pulled from the NEON VELOCITY Phase 03 report (30 Oct 2026). The repo also documents what is **not** verified yet — see `KNOWN_LIMITATIONS.md`. I would rather show the limits than overclaim.
+> **Verification note:** the telemetry above is from the NEON VELOCITY Phase 03 verification report (30 Oct 2026) inside the private project repository, so it cannot be reproduced from a public link yet. That report also documents what is **not** verified — see `KNOWN_LIMITATIONS.md` there. I would rather show the limits than overclaim.
 
 <br>
 
@@ -284,7 +307,7 @@ HTML landing page for IEEE Day at ICBT Campus — contact details and event info
 </p>
 
 <p align="center">
-  <sub>Self-hosted SVGs generated from the GitHub API — no third-party stats service, no 503s, no rate-limit badge graveyard. Snapshot captured 3 Nov 2026; the 3D graph and snake below refresh daily.</sub>
+  <sub>Committed snapshots generated from the GitHub API on 3 Nov 2026 — the stats and activity cards above are <b>not live</b> and will be refreshed when the next snapshot is taken. The 3D graph and snake below refresh daily through GitHub Actions. Other badges on this page (shields.io, skillicons.dev, readme-typing-svg, komarev view counter) are third-party images loaded by GitHub's image proxy.</sub>
 </p>
 
 <h3 align="center">🧊 3D contribution graph</h3>
